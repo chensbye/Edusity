@@ -11,6 +11,7 @@ import Contact from './components/contact/contact'
 const App = () => {
   return (
     <div>
+      {/* test */}
       <Navbar/>
       <Hero/>
       <div className = "container">
